@@ -1,0 +1,301 @@
+startup_id,sector,country,stage,year,funding_meur
+S0001,EdTech,Netherlands,Seed,2025,1.16
+S0002,EdTech,Germany,Seed,2025,1.25
+S0003,E-commerce,Germany,Seed,2022,1.01
+S0004,E-commerce,Netherlands,Pre-seed,2024,0.1
+S0005,Climate,Spain,Series B,2023,40.37
+S0006,E-commerce,France,Seed,2019,0.47
+S0007,EdTech,Italy,Series A,2022,4.84
+S0008,HealthTech,France,Seed,2024,1.24
+S0009,Fintech,France,Pre-seed,2021,0.36
+S0010,E-commerce,Italy,Seed,2021,1.03
+S0011,SaaS,Italy,Pre-seed,2023,0.48
+S0012,E-commerce,Germany,Seed,2019,2.32
+S0013,Fintech,Germany,Series A,2019,10.37
+S0014,Climate,France,Series B,2023,39.51
+S0015,SaaS,Germany,Series A,2021,6.99
+S0016,E-commerce,Sweden,Series B,2020,17.09
+S0017,Fintech,France,Pre-seed,2022,0.23
+S0018,Climate,France,Seed,2024,2.67
+S0019,Climate,Italy,Seed,2022,3.27
+S0020,E-commerce,Sweden,Pre-seed,2025,0.32
+S0021,Fintech,Germany,Series B,2022,59.81
+S0022,EdTech,Italy,Seed,2020,0.72
+S0023,E-commerce,Spain,Pre-seed,2025,0.2
+S0024,Fintech,Germany,Pre-seed,2024,0.27
+S0025,SaaS,Spain,Seed,2020,2.9
+S0026,EdTech,Italy,Seed,2022,0.67
+S0027,HealthTech,Netherlands,Pre-seed,2020,0.46
+S0028,AI,Sweden,Pre-seed,2020,0.62
+S0029,Climate,Spain,Seed,2022,0.68
+S0030,EdTech,Sweden,Pre-seed,2020,0.33
+S0031,Climate,Netherlands,Seed,2023,1.9
+S0032,AI,Sweden,Seed,2020,1.5
+S0033,E-commerce,Spain,Seed,2019,0.96
+S0034,HealthTech,Poland,Series B,2019,22.23
+S0035,Fintech,Italy,Seed,2021,1.71
+S0036,HealthTech,Italy,Seed,2020,2.73
+S0037,AI,Poland,Series B,2023,47.89
+S0038,Fintech,Sweden,Pre-seed,2022,0.67
+S0039,Fintech,Italy,Series A,2024,4.68
+S0040,SaaS,Germany,Pre-seed,2019,0.14
+S0041,AI,Italy,Seed,2024,3.28
+S0042,SaaS,Germany,Pre-seed,2024,0.34
+S0043,E-commerce,France,Pre-seed,2025,0.09
+S0044,Fintech,Spain,Seed,2022,1.74
+S0045,Fintech,Italy,Pre-seed,2024,0.19
+S0046,Climate,Poland,Pre-seed,2022,0.62
+S0047,Climate,France,Seed,2025,2.04
+S0048,EdTech,Italy,Seed,2023,0.5
+S0049,AI,Italy,Pre-seed,2025,0.57
+S0050,SaaS,Netherlands,Series B,2021,23.44
+S0051,HealthTech,France,Seed,2025,2.76
+S0052,Climate,France,Seed,2020,1.45
+S0053,HealthTech,Spain,Seed,2025,2.51
+S0054,HealthTech,Germany,Series B,2023,46.99
+S0055,HealthTech,France,Pre-seed,2025,0.55
+S0056,Fintech,Sweden,Pre-seed,2021,0.61
+S0057,Climate,Germany,Pre-seed,2020,0.57
+S0058,EdTech,France,Seed,2021,1.6
+S0059,EdTech,France,Series A,2019,9.06
+S0060,EdTech,Italy,Pre-seed,2024,0.17
+S0061,AI,Poland,Seed,2019,2.94
+S0062,HealthTech,Italy,Seed,2025,1.17
+S0063,E-commerce,Italy,Series A,2024,3.51
+S0064,EdTech,Spain,Pre-seed,2025,0.2
+S0065,HealthTech,Germany,Pre-seed,2022,0.23
+S0066,E-commerce,France,Series A,2024,2.75
+S0067,E-commerce,Germany,Pre-seed,2024,0.46
+S0068,E-commerce,Germany,Seed,2025,1.98
+S0069,Fintech,France,Series B,2024,32.09
+S0070,HealthTech,Spain,Seed,2019,1.44
+S0071,EdTech,Poland,Seed,2021,1.16
+S0072,HealthTech,Italy,Seed,2025,2.55
+S0073,AI,Italy,Seed,2020,3.85
+S0074,SaaS,France,Series B,2025,47.43
+S0075,AI,Netherlands,Pre-seed,2021,0.49
+S0076,SaaS,France,Pre-seed,2025,0.24
+S0077,HealthTech,Netherlands,Series B,2019,28.3
+S0078,EdTech,Germany,Pre-seed,2025,0.39
+S0079,EdTech,Netherlands,Seed,2023,1.82
+S0080,Climate,France,Seed,2024,0.79
+S0081,EdTech,France,Pre-seed,2025,0.33
+S0082,EdTech,France,Seed,2023,0.8
+S0083,E-commerce,Netherlands,Seed,2023,0.82
+S0084,EdTech,France,Series A,2023,6.28
+S0085,Fintech,France,Seed,2023,1.73
+S0086,Fintech,France,Seed,2022,2.23
+S0087,Fintech,France,Series B,2024,22.0
+S0088,Climate,France,Series B,2025,51.8
+S0089,Climate,France,Pre-seed,2021,0.35
+S0090,Climate,France,Series A,2019,5.83
+S0091,SaaS,Italy,Seed,2025,2.94
+S0092,HealthTech,Germany,Pre-seed,2024,0.24
+S0093,HealthTech,Spain,Series A,2019,9.0
+S0094,E-commerce,France,Seed,2021,1.84
+S0095,Climate,Italy,Series A,2024,8.76
+S0096,HealthTech,France,Seed,2025,2.08
+S0097,EdTech,Germany,Seed,2023,1.42
+S0098,HealthTech,Netherlands,Series A,2024,12.73
+S0099,SaaS,Spain,Series B,2020,20.29
+S0100,Fintech,Italy,Series B,2020,20.44
+S0101,Climate,Italy,Pre-seed,2025,0.63
+S0102,AI,Italy,Seed,2022,2.9
+S0103,Fintech,Germany,Series A,2024,8.75
+S0104,SaaS,Italy,Series A,2023,10.62
+S0105,AI,Netherlands,Seed,2025,0.95
+S0106,Fintech,Poland,Pre-seed,2023,0.43
+S0107,HealthTech,Germany,Seed,2019,1.01
+S0108,SaaS,Sweden,Series A,2019,9.96
+S0109,AI,France,Pre-seed,2025,0.21
+S0110,Climate,France,Seed,2022,1.13
+S0111,AI,Poland,Seed,2025,1.4
+S0112,SaaS,Poland,Seed,2022,2.8
+S0113,Fintech,France,Seed,2019,1.57
+S0114,E-commerce,Poland,Pre-seed,2025,0.44
+S0115,EdTech,Spain,Series B,2023,23.95
+S0116,E-commerce,Germany,Seed,2019,1.89
+S0117,E-commerce,Sweden,Series A,2020,11.01
+S0118,AI,Germany,Series A,2022,17.06
+S0119,AI,Germany,Seed,2025,1.9
+S0120,Fintech,Netherlands,Seed,2024,3.31
+S0121,SaaS,Sweden,Pre-seed,2024,0.25
+S0122,Climate,France,Pre-seed,2023,0.15
+S0123,Climate,Spain,Seed,2024,0.88
+S0124,EdTech,Italy,Seed,2023,0.54
+S0125,Climate,France,Pre-seed,2019,0.53
+S0126,Fintech,Italy,Seed,2021,1.43
+S0127,EdTech,France,Seed,2023,1.34
+S0128,AI,France,Series B,2024,20.85
+S0129,E-commerce,Sweden,Seed,2022,2.26
+S0130,Climate,Sweden,Pre-seed,2025,0.38
+S0131,Fintech,France,Seed,2022,1.86
+S0132,EdTech,Germany,Seed,2023,0.85
+S0133,EdTech,Sweden,Seed,2024,1.6
+S0134,Fintech,Poland,Pre-seed,2023,0.15
+S0135,E-commerce,Spain,Pre-seed,2019,0.44
+S0136,Fintech,Spain,Series A,2024,17.2
+S0137,HealthTech,France,Pre-seed,2022,0.23
+S0138,Fintech,France,Series A,2025,14.01
+S0139,E-commerce,Germany,Seed,2024,0.63
+S0140,Climate,Italy,Seed,2025,0.69
+S0141,Fintech,Germany,Seed,2020,2.6
+S0142,SaaS,Spain,Seed,2024,1.55
+S0143,EdTech,Netherlands,Series A,2020,10.1
+S0144,HealthTech,France,Series A,2023,13.71
+S0145,EdTech,Netherlands,Series A,2021,4.38
+S0146,EdTech,Spain,Seed,2020,1.46
+S0147,HealthTech,Sweden,Series A,2023,14.76
+S0148,AI,Italy,Series B,2019,17.3
+S0149,Fintech,Spain,Pre-seed,2019,0.25
+S0150,E-commerce,Italy,Pre-seed,2024,0.14
+S0151,SaaS,France,Pre-seed,2021,0.21
+S0152,AI,Italy,Seed,2025,0.96
+S0153,E-commerce,Netherlands,Pre-seed,2025,0.39
+S0154,Climate,Poland,Pre-seed,2022,0.56
+S0155,AI,Netherlands,Seed,2023,1.84
+S0156,AI,Netherlands,Seed,2020,2.2
+S0157,Fintech,France,Seed,2021,0.84
+S0158,EdTech,France,Pre-seed,2025,0.31
+S0159,E-commerce,Italy,Pre-seed,2021,0.17
+S0160,Fintech,Spain,Seed,2022,2.77
+S0161,SaaS,Netherlands,Seed,2020,1.39
+S0162,SaaS,Netherlands,Series A,2021,11.51
+S0163,AI,Netherlands,Seed,2022,2.56
+S0164,Climate,Germany,Series B,2022,53.65
+S0165,EdTech,Germany,Series A,2021,9.06
+S0166,AI,Germany,Pre-seed,2022,0.7
+S0167,SaaS,Poland,Series A,2023,4.86
+S0168,HealthTech,Germany,Seed,2025,1.64
+S0169,E-commerce,Italy,Series A,2023,2.95
+S0170,SaaS,Sweden,Pre-seed,2024,0.52
+S0171,EdTech,France,Seed,2025,1.3
+S0172,SaaS,Poland,Seed,2021,0.71
+S0173,HealthTech,Italy,Seed,2025,2.12
+S0174,HealthTech,France,Pre-seed,2023,0.27
+S0175,SaaS,Germany,Seed,2021,2.18
+S0176,EdTech,Netherlands,Seed,2019,1.59
+S0177,Climate,Poland,Series B,2024,27.8
+S0178,Climate,Netherlands,Pre-seed,2022,0.64
+S0179,EdTech,Germany,Seed,2019,1.75
+S0180,Climate,Netherlands,Seed,2020,2.59
+S0181,Climate,Spain,Series B,2021,21.74
+S0182,SaaS,Germany,Seed,2019,1.68
+S0183,SaaS,Spain,Series A,2025,14.04
+S0184,E-commerce,France,Series B,2023,24.22
+S0185,SaaS,Italy,Series A,2020,7.31
+S0186,EdTech,Poland,Seed,2023,1.24
+S0187,SaaS,France,Seed,2025,2.84
+S0188,E-commerce,France,Seed,2025,0.92
+S0189,SaaS,Spain,Series A,2025,14.48
+S0190,HealthTech,Germany,Seed,2020,2.87
+S0191,Climate,Sweden,Series A,2025,10.11
+S0192,Fintech,Spain,Pre-seed,2020,0.66
+S0193,SaaS,France,Series A,2020,11.56
+S0194,HealthTech,France,Seed,2025,1.3
+S0195,E-commerce,Netherlands,Pre-seed,2020,0.33
+S0196,SaaS,France,Series B,2019,17.72
+S0197,Fintech,Germany,Series A,2025,5.75
+S0198,SaaS,Germany,Pre-seed,2024,0.36
+S0199,AI,France,Series A,2024,14.06
+S0200,SaaS,Italy,Series A,2020,8.0
+S0201,Fintech,Poland,Series B,2022,23.9
+S0202,EdTech,France,Seed,2025,2.04
+S0203,Climate,Italy,Seed,2021,3.29
+S0204,Fintech,Germany,Seed,2024,1.02
+S0205,AI,France,Seed,2025,3.6
+S0206,Fintech,Netherlands,Seed,2024,2.73
+S0207,EdTech,Italy,Pre-seed,2025,0.07
+S0208,E-commerce,Poland,Series B,2023,14.22
+S0209,EdTech,Poland,Seed,2021,1.67
+S0210,Fintech,Germany,Seed,2020,1.73
+S0211,SaaS,Sweden,Pre-seed,2023,0.33
+S0212,Climate,Netherlands,Seed,2019,0.83
+S0213,HealthTech,Spain,Seed,2024,0.95
+S0214,Fintech,Netherlands,Pre-seed,2023,0.54
+S0215,Fintech,Germany,Pre-seed,2019,0.38
+S0216,SaaS,Sweden,Series A,2022,14.12
+S0217,HealthTech,Poland,Pre-seed,2025,0.45
+S0218,Climate,Spain,Seed,2024,1.65
+S0219,E-commerce,Poland,Seed,2024,2.37
+S0220,SaaS,Germany,Seed,2021,1.27
+S0221,EdTech,Germany,Seed,2023,0.93
+S0222,Fintech,Spain,Pre-seed,2020,0.27
+S0223,SaaS,France,Seed,2021,2.03
+S0224,EdTech,Poland,Seed,2023,2.1
+S0225,HealthTech,France,Series A,2019,10.53
+S0226,Fintech,Italy,Pre-seed,2022,0.47
+S0227,SaaS,Italy,Seed,2025,1.4
+S0228,Fintech,France,Seed,2024,1.01
+S0229,EdTech,France,Series B,2019,23.31
+S0230,AI,Sweden,Pre-seed,2025,0.37
+S0231,E-commerce,Italy,Pre-seed,2024,0.44
+S0232,EdTech,Germany,Pre-seed,2020,0.13
+S0233,Fintech,France,Seed,2022,1.14
+S0234,AI,Italy,Series B,2025,52.51
+S0235,Climate,Spain,Series A,2024,13.91
+S0236,HealthTech,France,Pre-seed,2019,0.17
+S0237,EdTech,France,Seed,2021,1.26
+S0238,EdTech,Sweden,Pre-seed,2019,0.29
+S0239,AI,Poland,Pre-seed,2022,0.81
+S0240,Climate,Germany,Seed,2023,3.06
+S0241,Climate,Poland,Seed,2022,3.0
+S0242,E-commerce,Spain,Seed,2025,1.27
+S0243,EdTech,Germany,Seed,2023,1.11
+S0244,SaaS,Netherlands,Series B,2021,39.57
+S0245,AI,Germany,Series B,2021,56.8
+S0246,EdTech,Netherlands,Seed,2020,0.57
+S0247,EdTech,Netherlands,Seed,2019,1.18
+S0248,HealthTech,France,Pre-seed,2024,0.3
+S0249,Fintech,Sweden,Pre-seed,2024,0.7
+S0250,E-commerce,France,Seed,2023,2.01
+S0251,AI,France,Pre-seed,2019,0.77
+S0252,E-commerce,Italy,Pre-seed,2023,0.31
+S0253,SaaS,Germany,Seed,2021,0.56
+S0254,Climate,Netherlands,Pre-seed,2025,0.4
+S0255,AI,Spain,Pre-seed,2019,0.35
+S0256,SaaS,Germany,Seed,2022,0.86
+S0257,E-commerce,France,Series A,2020,4.35
+S0258,AI,Netherlands,Series A,2020,9.51
+S0259,Climate,Italy,Series A,2024,14.91
+S0260,HealthTech,France,Series B,2020,19.28
+S0261,Fintech,Spain,Series A,2021,14.05
+S0262,SaaS,Netherlands,Seed,2024,2.7
+S0263,E-commerce,France,Seed,2019,0.74
+S0264,Fintech,Poland,Series A,2020,7.47
+S0265,EdTech,Spain,Series A,2025,4.4
+S0266,EdTech,Netherlands,Series A,2023,6.43
+S0267,HealthTech,Spain,Series B,2021,17.04
+S0268,Climate,Sweden,Seed,2022,3.07
+S0269,Fintech,Italy,Pre-seed,2023,0.29
+S0270,E-commerce,France,Pre-seed,2020,0.19
+S0271,HealthTech,Germany,Series A,2024,9.58
+S0272,HealthTech,Sweden,Pre-seed,2019,0.41
+S0273,EdTech,Germany,Series B,2022,10.0
+S0274,E-commerce,Spain,Pre-seed,2021,0.21
+S0275,Fintech,France,Seed,2023,3.08
+S0276,EdTech,Poland,Seed,2023,0.65
+S0277,HealthTech,Italy,Series A,2022,5.82
+S0278,E-commerce,Germany,Seed,2024,1.98
+S0279,Climate,France,Pre-seed,2025,0.43
+S0280,Fintech,Germany,Seed,2024,0.76
+S0281,HealthTech,Germany,Seed,2023,0.54
+S0282,Climate,France,Seed,2024,1.27
+S0283,Fintech,Italy,Series A,2020,11.79
+S0284,E-commerce,Poland,Seed,2023,0.69
+S0285,Fintech,Spain,Seed,2025,2.46
+S0286,SaaS,Poland,Seed,2022,0.72
+S0287,HealthTech,Germany,Series A,2020,4.92
+S0288,E-commerce,Spain,Seed,2022,0.52
+S0289,SaaS,Spain,Seed,2024,2.93
+S0290,Climate,Poland,Pre-seed,2023,0.65
+S0291,Climate,France,Pre-seed,2019,0.11
+S0292,EdTech,Italy,Seed,2022,1.32
+S0293,Fintech,Sweden,Seed,2024,3.59
+S0294,AI,Spain,Series A,2021,8.45
+S0295,HealthTech,France,Seed,2019,2.83
+S0296,SaaS,Sweden,Seed,2023,1.05
+S0297,EdTech,Spain,Pre-seed,2019,0.33
+S0298,E-commerce,Netherlands,Seed,2020,1.33
+S0299,E-commerce,Germany,Seed,2022,1.96
+S0300,SaaS,Germany,Pre-seed,2025,0.37
